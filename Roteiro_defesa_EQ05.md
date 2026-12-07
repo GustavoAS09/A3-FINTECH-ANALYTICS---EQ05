@@ -1,6 +1,6 @@
 # Roteiro de defesa oral — EQ05
 
-**1. Introdução**
+**1. Introdução**  
 Nosso objetivo foi construir um pipeline de análise de dados para identificar sinais de risco em quatro frentes: segurança dos dispositivos, integridade cadastral, comportamento estatístico e relações em grafo. Usamos a semente oficial EQ05, 4050369553.
 
 **2. Etapa 1**
