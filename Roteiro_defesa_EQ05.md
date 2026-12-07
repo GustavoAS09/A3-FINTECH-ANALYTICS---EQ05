@@ -4,6 +4,7 @@
 Nosso objetivo foi construir um pipeline de análise de dados para identificar sinais de risco em quatro frentes: segurança dos dispositivos, integridade cadastral, comportamento estatístico e relações em grafo. Usamos a semente oficial EQ05, 4050369553.
 
 **2. Etapa 1**
+
 Na auditoria de bits, isolamos os quatro bits inferiores com AND 0x0F. Com XOR, comparamos o nibble com a referência 0x01. Quatro sessões ficaram conformes e 91 apresentaram divergência. O agrupamento de dispositivos por contas distintas não encontrou dispositivo compartilhado.
 
 **3. Etapa 2**
